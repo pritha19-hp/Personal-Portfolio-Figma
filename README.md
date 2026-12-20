@@ -126,5 +126,5 @@ By organizing personal information, skills, projects and contact details into de
 **Design Tool:** Figma  
 **Primary Focus:** Interface Design, Visual Hierarchy and Interactive Prototyping
 
-# Personal-Portfolio-Figma
-https://www.figma.com/proto/BpAP2yhgnvqwTc7mCv8qph/Personal-Portfolio?node-id=2-3&starting-point-node-id=2%3A3&t=VE4xwapFbPMRMKGv-1
+Live link :-
+(Personal-Portfolio-Figma)[https://www.figma.com/proto/BpAP2yhgnvqwTc7mCv8qph/Personal-Portfolio?node-id=2-3&starting-point-node-id=2%3A3&t=VE4xwapFbPMRMKGv-1]
